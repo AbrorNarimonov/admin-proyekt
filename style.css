@@ -1,0 +1,11 @@
+.kino{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: beige;
+  padding: 10px;
+  border-radius: 3px;
+  box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+  margin: 10px;
+}
+
